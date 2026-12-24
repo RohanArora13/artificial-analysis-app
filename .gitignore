@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Backend
+node_modules/
+.wrangler/
+.dev.vars
+.env*

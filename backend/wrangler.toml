@@ -1,0 +1,20 @@
+name = "artificial-analysis-app"
+main = "src/index.ts"
+compatibility_date = "2026-06-01"
+
+# Checks for new models every 15 minutes. Data that is already saved is only read again
+# once it is older than REFRESH_HOURS. DAILY_CALLS is what the key's plan allows.
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+MCP_URL = "https://mcp.artificialanalysis.ai/mcp"
+REFRESH_HOURS = "168"
+DAILY_CALLS = "100"
+
+# Wrangler creates this namespace on the first deploy.
+[[kv_namespaces]]
+binding = "CACHE"
+
+# The Artificial Analysis key is a secret, never a var:
+#   npx wrangler secret put AA_API_KEY

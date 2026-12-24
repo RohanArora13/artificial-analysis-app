@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development. .dev.vars is git-ignored.
+# With the mock server (npm run mock) any key works:
+AA_API_KEY=mock
+MCP_URL=http://localhost:8788/mcp
