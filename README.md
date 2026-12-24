@@ -9,10 +9,10 @@
 ![Flutter 3.41+](https://img.shields.io/badge/Flutter-3.41%2B-02569B?logo=flutter&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare&logoColor=white)
 
-<img src="docs/images/home.png" width="200" alt="Home, with charts of intelligence and cost">
-<img src="docs/images/models.png" width="200" alt="Models ranked by intelligence">
-<img src="docs/images/compare.png" width="200" alt="Three models compared side by side">
-<img src="docs/images/media-dark.png" width="200" alt="Image model rankings in a dark theme">
+<img src="docs/images/home.png" width="24%" alt="Home, with charts of intelligence and cost">
+<img src="docs/images/models.png" width="24%" alt="Models ranked by intelligence">
+<img src="docs/images/compare.png" width="24%" alt="Three models compared side by side">
+<img src="docs/images/media-dark.png" width="24%" alt="Image model rankings in a dark theme">
 
 <sub>Data in the screenshots: <a href="https://artificialanalysis.ai">Artificial Analysis</a>, December 2026</sub>
 
