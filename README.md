@@ -29,9 +29,10 @@ An unofficial, open-source Flutter app for iOS and Android, with its own small b
 
 ## How it works
 
-```
-Flutter app  ── GET /v1/… ──▶  Cloudflare Worker  ── every 15 min ──▶  Artificial Analysis
-  (no key)                     (cache, holds key)                       (official MCP server)
+```mermaid
+flowchart LR
+  A["Flutter app<br/>no key"] -->|"GET /v1/…"| B["Cloudflare Worker<br/>cache, holds the key"]
+  B -->|"every 15 min"| C["Artificial Analysis<br/>official MCP server"]
 ```
 
 The app only reads the backend's cache, so more users never means more API calls.
